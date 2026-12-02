@@ -3,8 +3,8 @@ class ChatMemorySync < Formula
 
   desc "Searchable memory bank of your AI coding chats across tools and machines"
   homepage "https://github.com/insideaayush/chat-memory-sync"
-  url "https://github.com/insideaayush/chat-memory-sync/archive/refs/tags/v0.7.0.tar.gz"
-  sha256 "99f55930164aa6720a1066c543356142dabefe57c50cc8c822392a1cca0b719d"
+  url "https://github.com/insideaayush/chat-memory-sync/archive/refs/tags/v0.8.0.tar.gz"
+  sha256 "0da05dcda6061fcd61af0ac39ac60f2572d3b3e311c56009ace52196e87d6630"
   license "MIT"
 
   depends_on "python@3.12"
